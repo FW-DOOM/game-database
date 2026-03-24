@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "game-database",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "C:\\Projects\\Game Database\\serve.cmd"],
+      "port": 8081,
+      "autoPort": true
+    }
+  ]
+}
